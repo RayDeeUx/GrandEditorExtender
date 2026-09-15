@@ -1,5 +1,5 @@
 {
-	"geode": "5.0.0-beta.4",
+	"geode": "5.10.1",
 	"gd": {
 		"win": "2.2081",
 		"mac": "2.2081",
@@ -8,14 +8,14 @@
 	},
 	"id": "raydeeux.grandeditorextension",
 	"name": "GrandEditorExtender",
-	"version": "v1.0.4",
+	"version": "v1.0.5",
 	"developers": [
 		"RayDeeUx",
 		"qimiko",
 		"hiimjasmine00"
 	],
 	"description": "\"I am the Grand Editor Extender!\"",
-	"repository": "https://github.com/RayDeeUx/GrandEditorExtender",
+	"repository": "https://codeberg.org/RayDeeUx/GrandEditorExtender",
 	"issues": {
 		"url": "https://discord.com/channels/911701438269386882/1205523212444639292",
 		"info": "Ping me <cl>(@erymanthus)</c> in the Geode SDK Discord server's <cl>#help</c> channel if you need help. <cr>DMs are NOT accepted.</c>"

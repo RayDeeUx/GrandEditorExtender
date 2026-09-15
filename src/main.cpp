@@ -3,6 +3,9 @@
 
 using namespace geode::prelude;
 
+#define ROBTOP_MAKES_GOOD_DECISIONS
+#undef ROBTOP_MAKES_GOOD_DECISIONS
+
 #define PATCH(x, y) (void) Mod::get()->patch(reinterpret_cast<void*>(geode::base::get() + x), y);
 
 // constexpr float maxObjPos = 240000.0f; // = 0x486a6000
