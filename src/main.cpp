@@ -170,21 +170,21 @@ $on_mod(Loaded) {
 
 	// DrawGridLayer::draw (uses 0x486a6000, 240000.0f)
 	// why is it split into three places?
-	PATCH(0x37b270 - ANDROID32_BASE, objPosPatch);
-	PATCH(0x37b994 - ANDROID32_BASE, objPosPatch);
-	PATCH(0x37bea0 - ANDROID32_BASE, objPosPatch);
+	PATCH(0x474a80 - ANDROID32_BASE, objPosPatch);
+	PATCH(0x475240 - ANDROID32_BASE, objPosPatch);
+	PATCH(0x475770 - ANDROID32_BASE, objPosPatch);
 
 	// EditorUI::getLimitedPosition (uses 0x486a6000, 240000.0f)
-	PATCH(0x391028 - ANDROID32_BASE, objPosPatch);
+	PATCH(0x71d954 - ANDROID32_BASE, objPosPatch);
 
 	// EditorUI::onCreateObject (uses 0x486a6000, 240000.0f)
-	PATCH(0x3b3e9c - ANDROID32_BASE, objPosPatch);
+	PATCH(0x4975c0 - ANDROID32_BASE, objPosPatch);
 
 	// EditorUI::constrainGameLayerPosition (uses 0x486a6780, 240030.0f)
-	PATCH(0x3913cc - ANDROID32_BASE, cameraPosPatch);
+	PATCH(0x4947cc - ANDROID32_BASE, cameraPosPatch);
 
 	// EditorUI::getGroupCenter (uses 0x497423f0, 999999.0f)
-	PATCH(0x3918c4 - ANDROID32_BASE, maxCtrPosPatch);
+	PATCH(0x71d8b0 - ANDROID32_BASE, maxCtrPosPatch);
 	#elif defined(GEODE_IS_WINDOWS) // ========================================================================
 	// for Windows, you need to find 0x486a6780 [240030.0f] and 0x486a6000 [240000.0f]
 	// addresses based on https://files.catbox.moe/joabt9.png [for 240030] or https://discord.com/channels/911701438269386882/911702535373475870/1577362390020919298
